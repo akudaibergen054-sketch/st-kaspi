@@ -1,7 +1,367 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-25T18:13:11" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-25T19:29:53" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SNEAKERTOWN</company>
   <merchantid>18082064</merchantid>
   <offers>
+    <offer sku="S24001-02-36">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-37">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-38">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="7"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-39">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-40">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-41">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-42">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-43">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-44">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S24001-02-45">
+      <model>Ботинки 1460 без меха черный S24001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>38500</price>
+    </offer>
+    <offer sku="S10746-90-36">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-37">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-38">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-39">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-40">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="5"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-41">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="5"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-42">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-43">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="5"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-44">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-45">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10746-90-46">
+      <model>Ботинки Zoom Gaiadome бежево-коричневый S10746-90</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-36">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-37">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-39">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-40">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="6"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-41">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-43">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-44">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-45">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="4"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S10748-02-47">
+      <model>Ботинки Zoom Gaiadome черный S10748-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="no" storeId="PP3" stockCount="0"/>
+      </availabilities>
+      <price>36900</price>
+    </offer>
+    <offer sku="S25010-06-35">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-36">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-37">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-38">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-39">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-41">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-42">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-43">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25010-06-44">
+      <model>Ботинки 6-inch Waterproof без меха желтый S25010-06</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>45900</price>
+    </offer>
+    <offer sku="S25001-02-37">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
+    <offer sku="S25001-02-38">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
+    <offer sku="S25001-02-39">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="3"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
+    <offer sku="S25001-02-40">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
+    <offer sku="S25001-02-42">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
+    <offer sku="S25001-02-43">
+      <model>Ботинки 6-inch на меху черный S25001-02</model>
+      <brand>Без бренда</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP3" stockCount="2"/>
+      </availabilities>
+      <price>53490</price>
+    </offer>
   </offers>
 </kaspi_catalog>
