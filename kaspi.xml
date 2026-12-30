@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-30T11:20:10" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-30T15:51:12" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>SNEAKERTOWN</company>
   <merchantid>18082064</merchantid>
   <offers>
@@ -5071,7 +5071,7 @@
       <model>Кроссовки Cloudtilt Pearl белый S10659-04</model>
       <brand>Без бренда</brand>
       <availabilities>
-        <availability available="no" storeId="PP3" stockCount="0"/>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
       </availabilities>
       <price>29900</price>
     </offer>
@@ -6943,7 +6943,7 @@
       <model>Кроссовки Air Force Mid 1 '07 черный на меху S10010-02</model>
       <brand>Без бренда</brand>
       <availabilities>
-        <availability available="no" storeId="PP3" stockCount="0"/>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
       </availabilities>
       <price>27900</price>
     </offer>
@@ -10495,7 +10495,7 @@
       <model>Кроссовки Cloudmonster Ice Alloy серый S10648-07</model>
       <brand>Без бренда</brand>
       <availabilities>
-        <availability available="no" storeId="PP3" stockCount="0"/>
+        <availability available="yes" storeId="PP3" stockCount="1"/>
       </availabilities>
       <price>26900</price>
     </offer>
